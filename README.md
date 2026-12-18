@@ -1,6 +1,6 @@
 # Banking77 Intent Classification: From Baseline to Production Service
 
-[![CI](https://github.com/arjunawasthi07/banking77-intent-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/arjunawasthi07/banking77-intent-mlops/actions/workflows/ci.yml)
+[![CI](https://github.com/arjunawasthi07/BankIntent/actions/workflows/ci.yml/badge.svg)](https://github.com/arjunawasthi07/BankIntent/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.116-009688?logo=fastapi)
 ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-1.20-lightgrey)
