@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "perturbations": {
+    "clean": {
+      "baseline": {
+        "accuracy": 0.8899,
+        "macro_f1": 0.8903,
+        "weighted_f1": 0.8903
+      }
+    },
+    "lowercase": {
+      "baseline": {
+        "accuracy": 0.8899,
+        "macro_f1": 0.8903,
+        "weighted_f1": 0.8903
+      }
+    },
+    "no_punctuation": {
+      "baseline": {
+        "accuracy": 0.8763,
+        "macro_f1": 0.8764,
+        "weighted_f1": 0.8764
+      }
+    },
+    "char_typos_5pct": {
+      "baseline": {
+        "accuracy": 0.7503,
+        "macro_f1": 0.7515,
+        "weighted_f1": 0.7515
+      }
+    },
+    "word_dropout_10pct": {
+      "baseline": {
+        "accuracy": 0.8458,
+        "macro_f1": 0.8472,
+        "weighted_f1": 0.8472
+      }
+    },
+    "word_shuffle": {
+      "baseline": {
+        "accuracy": 0.8519,
+        "macro_f1": 0.8507,
+        "weighted_f1": 0.8507
+      }
+    }
+  }
+}

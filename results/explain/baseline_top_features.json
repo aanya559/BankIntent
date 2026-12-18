@@ -1,0 +1,2620 @@
+{
+  "activate_my_card": [
+    {
+      "term": "activate",
+      "weight": 10.0637
+    },
+    {
+      "term": "activating",
+      "weight": 7.902
+    },
+    {
+      "term": "activation",
+      "weight": 7.6179
+    },
+    {
+      "term": "activated",
+      "weight": 6.1117
+    },
+    {
+      "term": "card",
+      "weight": 5.9657
+    },
+    {
+      "term": "to activate",
+      "weight": 5.806
+    },
+    {
+      "term": "activate my",
+      "weight": 5.1576
+    },
+    {
+      "term": "my new",
+      "weight": 4.5921
+    }
+  ],
+  "age_limit": [
+    {
+      "term": "age",
+      "weight": 8.2614
+    },
+    {
+      "term": "an account",
+      "weight": 5.6212
+    },
+    {
+      "term": "old",
+      "weight": 4.8082
+    },
+    {
+      "term": "children",
+      "weight": 4.6746
+    },
+    {
+      "term": "account for",
+      "weight": 3.9263
+    },
+    {
+      "term": "kids",
+      "weight": 3.6552
+    },
+    {
+      "term": "my daughter",
+      "weight": 3.5829
+    },
+    {
+      "term": "how old",
+      "weight": 3.5068
+    }
+  ],
+  "apple_pay_or_google_pay": [
+    {
+      "term": "apple",
+      "weight": 8.4577
+    },
+    {
+      "term": "pay",
+      "weight": 7.7675
+    },
+    {
+      "term": "google",
+      "weight": 7.2339
+    },
+    {
+      "term": "google pay",
+      "weight": 5.3908
+    },
+    {
+      "term": "watch",
+      "weight": 4.5685
+    },
+    {
+      "term": "apple watch",
+      "weight": 4.439
+    },
+    {
+      "term": "top",
+      "weight": 4.4061
+    },
+    {
+      "term": "apple pay",
+      "weight": 4.2628
+    }
+  ],
+  "atm_support": [
+    {
+      "term": "atms",
+      "weight": 8.8922
+    },
+    {
+      "term": "atm",
+      "weight": 8.6465
+    },
+    {
+      "term": "this card",
+      "weight": 4.7792
+    },
+    {
+      "term": "withdraw money",
+      "weight": 4.5494
+    },
+    {
+      "term": "withdraw",
+      "weight": 4.2404
+    },
+    {
+      "term": "get money",
+      "weight": 3.6317
+    },
+    {
+      "term": "any atm",
+      "weight": 3.1902
+    },
+    {
+      "term": "mastercard",
+      "weight": 3.1298
+    }
+  ],
+  "automatic_top_up": [
+    {
+      "term": "automatically",
+      "weight": 9.2125
+    },
+    {
+      "term": "auto top",
+      "weight": 7.9975
+    },
+    {
+      "term": "auto",
+      "weight": 7.9975
+    },
+    {
+      "term": "top",
+      "weight": 5.7092
+    },
+    {
+      "term": "traveling",
+      "weight": 4.6888
+    },
+    {
+      "term": "automatic",
+      "weight": 4.2412
+    },
+    {
+      "term": "up",
+      "weight": 3.8596
+    },
+    {
+      "term": "top up",
+      "weight": 3.8533
+    }
+  ],
+  "balance_not_updated_after_bank_transfer": [
+    {
+      "term": "transferred",
+      "weight": 8.1179
+    },
+    {
+      "term": "transfer",
+      "weight": 8.0547
+    },
+    {
+      "term": "balance",
+      "weight": 6.8723
+    },
+    {
+      "term": "bank",
+      "weight": 5.3373
+    },
+    {
+      "term": "uk",
+      "weight": 4.5978
+    },
+    {
+      "term": "transfers",
+      "weight": 4.126
+    },
+    {
+      "term": "my balance",
+      "weight": 3.92
+    },
+    {
+      "term": "bank transfer",
+      "weight": 3.8979
+    }
+  ],
+  "balance_not_updated_after_cheque_or_cash_deposit": [
+    {
+      "term": "deposited",
+      "weight": 9.0649
+    },
+    {
+      "term": "deposit",
+      "weight": 8.8737
+    },
+    {
+      "term": "cheque",
+      "weight": 8.4977
+    },
+    {
+      "term": "balance",
+      "weight": 5.0778
+    },
+    {
+      "term": "cash",
+      "weight": 5.0718
+    },
+    {
+      "term": "check",
+      "weight": 4.7856
+    },
+    {
+      "term": "cash deposit",
+      "weight": 4.0206
+    },
+    {
+      "term": "my cheque",
+      "weight": 3.9371
+    }
+  ],
+  "beneficiary_not_allowed": [
+    {
+      "term": "beneficiary",
+      "weight": 10.9911
+    },
+    {
+      "term": "transfer",
+      "weight": 7.0084
+    },
+    {
+      "term": "why",
+      "weight": 4.7629
+    },
+    {
+      "term": "transfer to",
+      "weight": 4.3816
+    },
+    {
+      "term": "crypto",
+      "weight": 4.3567
+    },
+    {
+      "term": "error",
+      "weight": 4.2064
+    },
+    {
+      "term": "not",
+      "weight": 3.8649
+    },
+    {
+      "term": "my beneficiary",
+      "weight": 3.8054
+    }
+  ],
+  "cancel_transfer": [
+    {
+      "term": "transaction",
+      "weight": 9.2739
+    },
+    {
+      "term": "cancel",
+      "weight": 8.4061
+    },
+    {
+      "term": "transfer",
+      "weight": 6.4936
+    },
+    {
+      "term": "wrong account",
+      "weight": 5.6675
+    },
+    {
+      "term": "made",
+      "weight": 4.5217
+    },
+    {
+      "term": "wrong",
+      "weight": 4.3766
+    },
+    {
+      "term": "to cancel",
+      "weight": 3.9156
+    },
+    {
+      "term": "the wrong",
+      "weight": 3.8359
+    }
+  ],
+  "card_about_to_expire": [
+    {
+      "term": "expires",
+      "weight": 7.7585
+    },
+    {
+      "term": "china",
+      "weight": 6.6688
+    },
+    {
+      "term": "expire",
+      "weight": 5.6536
+    },
+    {
+      "term": "expired",
+      "weight": 5.5504
+    },
+    {
+      "term": "new",
+      "weight": 5.4258
+    },
+    {
+      "term": "card",
+      "weight": 4.4783
+    },
+    {
+      "term": "card expires",
+      "weight": 4.4733
+    },
+    {
+      "term": "expiration",
+      "weight": 4.4394
+    }
+  ],
+  "card_acceptance": [
+    {
+      "term": "card",
+      "weight": 6.2443
+    },
+    {
+      "term": "this card",
+      "weight": 5.2022
+    },
+    {
+      "term": "my card",
+      "weight": 4.8218
+    },
+    {
+      "term": "businesses",
+      "weight": 4.5807
+    },
+    {
+      "term": "where",
+      "weight": 4.3193
+    },
+    {
+      "term": "accepts",
+      "weight": 4.089
+    },
+    {
+      "term": "use my",
+      "weight": 3.7932
+    },
+    {
+      "term": "can use",
+      "weight": 3.7107
+    }
+  ],
+  "card_arrival": [
+    {
+      "term": "card",
+      "weight": 6.5328
+    },
+    {
+      "term": "my new",
+      "weight": 6.3342
+    },
+    {
+      "term": "track",
+      "weight": 5.5117
+    },
+    {
+      "term": "tracking",
+      "weight": 5.0963
+    },
+    {
+      "term": "delivery",
+      "weight": 4.8521
+    },
+    {
+      "term": "my card",
+      "weight": 4.6183
+    },
+    {
+      "term": "new card",
+      "weight": 4.1269
+    },
+    {
+      "term": "week",
+      "weight": 3.7056
+    }
+  ],
+  "card_delivery_estimate": [
+    {
+      "term": "delivery",
+      "weight": 6.5161
+    },
+    {
+      "term": "my card",
+      "weight": 5.8084
+    },
+    {
+      "term": "delivered",
+      "weight": 5.6513
+    },
+    {
+      "term": "when",
+      "weight": 4.0175
+    },
+    {
+      "term": "card to",
+      "weight": 3.8543
+    },
+    {
+      "term": "me my",
+      "weight": 3.7073
+    },
+    {
+      "term": "date",
+      "weight": 3.527
+    },
+    {
+      "term": "to the",
+      "weight": 3.4612
+    }
+  ],
+  "card_linking": [
+    {
+      "term": "link",
+      "weight": 9.1443
+    },
+    {
+      "term": "card",
+      "weight": 6.4066
+    },
+    {
+      "term": "reactivate",
+      "weight": 6.0146
+    },
+    {
+      "term": "app",
+      "weight": 5.5978
+    },
+    {
+      "term": "the app",
+      "weight": 5.4657
+    },
+    {
+      "term": "found",
+      "weight": 5.1791
+    },
+    {
+      "term": "to link",
+      "weight": 4.305
+    },
+    {
+      "term": "it",
+      "weight": 4.211
+    }
+  ],
+  "card_not_working": [
+    {
+      "term": "my card",
+      "weight": 6.5908
+    },
+    {
+      "term": "card",
+      "weight": 6.2823
+    },
+    {
+      "term": "work",
+      "weight": 5.7322
+    },
+    {
+      "term": "working",
+      "weight": 5.7307
+    },
+    {
+      "term": "any transactions",
+      "weight": 3.9828
+    },
+    {
+      "term": "broken",
+      "weight": 3.8064
+    },
+    {
+      "term": "broke",
+      "weight": 3.5052
+    },
+    {
+      "term": "today",
+      "weight": 3.4947
+    }
+  ],
+  "card_payment_fee_charged": [
+    {
+      "term": "fee",
+      "weight": 10.5387
+    },
+    {
+      "term": "fees",
+      "weight": 7.648
+    },
+    {
+      "term": "charged",
+      "weight": 7.1031
+    },
+    {
+      "term": "payments",
+      "weight": 4.1704
+    },
+    {
+      "term": "for using",
+      "weight": 4.0552
+    },
+    {
+      "term": "paying",
+      "weight": 3.8804
+    },
+    {
+      "term": "card",
+      "weight": 3.8723
+    },
+    {
+      "term": "when",
+      "weight": 3.7719
+    }
+  ],
+  "card_payment_not_recognised": [
+    {
+      "term": "payment",
+      "weight": 11.0229
+    },
+    {
+      "term": "charge",
+      "weight": 5.7389
+    },
+    {
+      "term": "payment in",
+      "weight": 4.5481
+    },
+    {
+      "term": "recognize",
+      "weight": 4.3239
+    },
+    {
+      "term": "make",
+      "weight": 3.9565
+    },
+    {
+      "term": "didn",
+      "weight": 3.7385
+    },
+    {
+      "term": "don",
+      "weight": 3.5566
+    },
+    {
+      "term": "that",
+      "weight": 3.5474
+    }
+  ],
+  "card_payment_wrong_exchange_rate": [
+    {
+      "term": "rate",
+      "weight": 8.6442
+    },
+    {
+      "term": "exchange",
+      "weight": 7.266
+    },
+    {
+      "term": "exchange rate",
+      "weight": 4.9268
+    },
+    {
+      "term": "purchase",
+      "weight": 4.1969
+    },
+    {
+      "term": "wrong",
+      "weight": 4.0389
+    },
+    {
+      "term": "bought",
+      "weight": 3.9826
+    },
+    {
+      "term": "currency",
+      "weight": 3.9562
+    },
+    {
+      "term": "charged",
+      "weight": 3.5324
+    }
+  ],
+  "card_swallowed": [
+    {
+      "term": "atm",
+      "weight": 8.7322
+    },
+    {
+      "term": "the atm",
+      "weight": 6.8048
+    },
+    {
+      "term": "my card",
+      "weight": 4.7816
+    },
+    {
+      "term": "machine",
+      "weight": 4.4878
+    },
+    {
+      "term": "card",
+      "weight": 4.302
+    },
+    {
+      "term": "card back",
+      "weight": 4.2035
+    },
+    {
+      "term": "swallowed",
+      "weight": 4.2026
+    },
+    {
+      "term": "back",
+      "weight": 3.4571
+    }
+  ],
+  "cash_withdrawal_charge": [
+    {
+      "term": "cash",
+      "weight": 7.7481
+    },
+    {
+      "term": "fee",
+      "weight": 7.603
+    },
+    {
+      "term": "withdrawal",
+      "weight": 7.12
+    },
+    {
+      "term": "atm",
+      "weight": 6.802
+    },
+    {
+      "term": "charged",
+      "weight": 6.215
+    },
+    {
+      "term": "withdrawals",
+      "weight": 4.8933
+    },
+    {
+      "term": "withdrawing",
+      "weight": 4.2244
+    },
+    {
+      "term": "charge",
+      "weight": 4.0529
+    }
+  ],
+  "cash_withdrawal_not_recognised": [
+    {
+      "term": "withdrawal",
+      "weight": 8.4881
+    },
+    {
+      "term": "cash",
+      "weight": 7.1001
+    },
+    {
+      "term": "app",
+      "weight": 4.7472
+    },
+    {
+      "term": "someone",
+      "weight": 4.4986
+    },
+    {
+      "term": "didn",
+      "weight": 4.322
+    },
+    {
+      "term": "withdraw",
+      "weight": 3.575
+    },
+    {
+      "term": "my app",
+      "weight": 3.4941
+    },
+    {
+      "term": "withdrawal on",
+      "weight": 3.352
+    }
+  ],
+  "change_pin": [
+    {
+      "term": "pin",
+      "weight": 11.776
+    },
+    {
+      "term": "my pin",
+      "weight": 7.2839
+    },
+    {
+      "term": "change",
+      "weight": 6.6965
+    },
+    {
+      "term": "change my",
+      "weight": 6.2807
+    },
+    {
+      "term": "new pin",
+      "weight": 4.6216
+    },
+    {
+      "term": "to change",
+      "weight": 3.418
+    },
+    {
+      "term": "can",
+      "weight": 2.8803
+    },
+    {
+      "term": "can change",
+      "weight": 2.4888
+    }
+  ],
+  "compromised_card": [
+    {
+      "term": "someone",
+      "weight": 6.3933
+    },
+    {
+      "term": "transactions",
+      "weight": 4.5566
+    },
+    {
+      "term": "card",
+      "weight": 3.9147
+    },
+    {
+      "term": "used",
+      "weight": 3.8702
+    },
+    {
+      "term": "my card",
+      "weight": 3.6453
+    },
+    {
+      "term": "think",
+      "weight": 3.4684
+    },
+    {
+      "term": "fraudulent",
+      "weight": 3.191
+    },
+    {
+      "term": "fraud",
+      "weight": 2.9393
+    }
+  ],
+  "contactless_not_working": [
+    {
+      "term": "contactless",
+      "weight": 10.7857
+    },
+    {
+      "term": "my contactless",
+      "weight": 4.9737
+    },
+    {
+      "term": "new card",
+      "weight": 3.5232
+    },
+    {
+      "term": "new",
+      "weight": 2.982
+    },
+    {
+      "term": "contactless payments",
+      "weight": 2.9677
+    },
+    {
+      "term": "solve",
+      "weight": 2.8279
+    },
+    {
+      "term": "processing",
+      "weight": 2.441
+    },
+    {
+      "term": "try",
+      "weight": 2.4205
+    }
+  ],
+  "country_support": [
+    {
+      "term": "countries",
+      "weight": 8.4702
+    },
+    {
+      "term": "in",
+      "weight": 5.8148
+    },
+    {
+      "term": "support",
+      "weight": 4.6945
+    },
+    {
+      "term": "in the",
+      "weight": 4.6517
+    },
+    {
+      "term": "get card",
+      "weight": 4.6342
+    },
+    {
+      "term": "eu",
+      "weight": 3.8374
+    },
+    {
+      "term": "the uk",
+      "weight": 3.6031
+    },
+    {
+      "term": "what countries",
+      "weight": 3.5501
+    }
+  ],
+  "declined_card_payment": [
+    {
+      "term": "declined",
+      "weight": 9.6341
+    },
+    {
+      "term": "payment",
+      "weight": 7.8022
+    },
+    {
+      "term": "decline",
+      "weight": 5.5436
+    },
+    {
+      "term": "card payment",
+      "weight": 5.3844
+    },
+    {
+      "term": "my card",
+      "weight": 5.3844
+    },
+    {
+      "term": "card",
+      "weight": 4.5462
+    },
+    {
+      "term": "store",
+      "weight": 4.3272
+    },
+    {
+      "term": "shop",
+      "weight": 4.3095
+    }
+  ],
+  "declined_cash_withdrawal": [
+    {
+      "term": "atm",
+      "weight": 9.424
+    },
+    {
+      "term": "cash",
+      "weight": 7.14
+    },
+    {
+      "term": "declined",
+      "weight": 7.0113
+    },
+    {
+      "term": "the atm",
+      "weight": 6.0739
+    },
+    {
+      "term": "why",
+      "weight": 4.3779
+    },
+    {
+      "term": "withdrawal",
+      "weight": 3.9848
+    },
+    {
+      "term": "get cash",
+      "weight": 3.8342
+    },
+    {
+      "term": "withdraw",
+      "weight": 3.6113
+    }
+  ],
+  "declined_transfer": [
+    {
+      "term": "declined",
+      "weight": 11.9356
+    },
+    {
+      "term": "transfer",
+      "weight": 8.4715
+    },
+    {
+      "term": "my transfer",
+      "weight": 5.306
+    },
+    {
+      "term": "message",
+      "weight": 4.5118
+    },
+    {
+      "term": "my transfers",
+      "weight": 4.2413
+    },
+    {
+      "term": "decline",
+      "weight": 4.0264
+    },
+    {
+      "term": "getting declined",
+      "weight": 4.0247
+    },
+    {
+      "term": "transfer was",
+      "weight": 3.5866
+    }
+  ],
+  "direct_debit_payment_not_recognised": [
+    {
+      "term": "debit",
+      "weight": 11.7123
+    },
+    {
+      "term": "direct",
+      "weight": 6.6787
+    },
+    {
+      "term": "direct debit",
+      "weight": 5.4204
+    },
+    {
+      "term": "dispute",
+      "weight": 4.9988
+    },
+    {
+      "term": "debit payment",
+      "weight": 3.5555
+    },
+    {
+      "term": "that",
+      "weight": 3.3202
+    },
+    {
+      "term": "charged my",
+      "weight": 3.1529
+    },
+    {
+      "term": "make",
+      "weight": 3.1498
+    }
+  ],
+  "disposable_card_limits": [
+    {
+      "term": "disposable",
+      "weight": 9.2719
+    },
+    {
+      "term": "cards",
+      "weight": 5.8555
+    },
+    {
+      "term": "disposable cards",
+      "weight": 5.7007
+    },
+    {
+      "term": "limits",
+      "weight": 4.7798
+    },
+    {
+      "term": "disposable card",
+      "weight": 4.3877
+    },
+    {
+      "term": "virtual",
+      "weight": 3.7335
+    },
+    {
+      "term": "restrictions",
+      "weight": 3.4486
+    },
+    {
+      "term": "virtual card",
+      "weight": 3.4269
+    }
+  ],
+  "edit_personal_details": [
+    {
+      "term": "details",
+      "weight": 8.8995
+    },
+    {
+      "term": "address",
+      "weight": 6.5566
+    },
+    {
+      "term": "name",
+      "weight": 5.6382
+    },
+    {
+      "term": "change",
+      "weight": 5.3519
+    },
+    {
+      "term": "change my",
+      "weight": 4.369
+    },
+    {
+      "term": "my address",
+      "weight": 3.7488
+    },
+    {
+      "term": "personal",
+      "weight": 3.6596
+    },
+    {
+      "term": "my details",
+      "weight": 3.5349
+    }
+  ],
+  "exchange_charge": [
+    {
+      "term": "exchange",
+      "weight": 7.9037
+    },
+    {
+      "term": "currency",
+      "weight": 6.5921
+    },
+    {
+      "term": "exchange fee",
+      "weight": 5.3972
+    },
+    {
+      "term": "exchanges",
+      "weight": 5.2088
+    },
+    {
+      "term": "currencies",
+      "weight": 5.0555
+    },
+    {
+      "term": "exchanging",
+      "weight": 4.9412
+    },
+    {
+      "term": "foreign",
+      "weight": 4.7922
+    },
+    {
+      "term": "discount",
+      "weight": 4.7093
+    }
+  ],
+  "exchange_rate": [
+    {
+      "term": "exchange",
+      "weight": 8.4016
+    },
+    {
+      "term": "exchange rate",
+      "weight": 6.841
+    },
+    {
+      "term": "rate",
+      "weight": 6.6339
+    },
+    {
+      "term": "rates",
+      "weight": 6.0129
+    },
+    {
+      "term": "exchange rates",
+      "weight": 4.8802
+    },
+    {
+      "term": "value",
+      "weight": 4.2063
+    },
+    {
+      "term": "your exchange",
+      "weight": 4.0618
+    },
+    {
+      "term": "exchanges",
+      "weight": 3.6433
+    }
+  ],
+  "exchange_via_app": [
+    {
+      "term": "currency",
+      "weight": 7.314
+    },
+    {
+      "term": "gbp",
+      "weight": 6.7195
+    },
+    {
+      "term": "currencies",
+      "weight": 6.0689
+    },
+    {
+      "term": "exchange",
+      "weight": 5.8882
+    },
+    {
+      "term": "aud",
+      "weight": 5.1743
+    },
+    {
+      "term": "to exchange",
+      "weight": 5.0622
+    },
+    {
+      "term": "app",
+      "weight": 4.0435
+    },
+    {
+      "term": "usd",
+      "weight": 3.8139
+    }
+  ],
+  "extra_charge_on_statement": [
+    {
+      "term": "pound",
+      "weight": 7.7517
+    },
+    {
+      "term": "statement",
+      "weight": 6.9017
+    },
+    {
+      "term": "extra",
+      "weight": 5.8012
+    },
+    {
+      "term": "my statement",
+      "weight": 5.3362
+    },
+    {
+      "term": "charge",
+      "weight": 5.2095
+    },
+    {
+      "term": "charged",
+      "weight": 5.1824
+    },
+    {
+      "term": "fee",
+      "weight": 5.0087
+    },
+    {
+      "term": "was charged",
+      "weight": 4.0776
+    }
+  ],
+  "failed_transfer": [
+    {
+      "term": "transfer",
+      "weight": 10.77
+    },
+    {
+      "term": "failed",
+      "weight": 6.6527
+    },
+    {
+      "term": "why",
+      "weight": 4.7101
+    },
+    {
+      "term": "my transfer",
+      "weight": 4.5903
+    },
+    {
+      "term": "my transaction",
+      "weight": 3.5782
+    },
+    {
+      "term": "failing",
+      "weight": 3.3722
+    },
+    {
+      "term": "system",
+      "weight": 3.3129
+    },
+    {
+      "term": "complete",
+      "weight": 3.2675
+    }
+  ],
+  "fiat_currency_support": [
+    {
+      "term": "currencies",
+      "weight": 9.0572
+    },
+    {
+      "term": "eur",
+      "weight": 8.0599
+    },
+    {
+      "term": "hold",
+      "weight": 5.9406
+    },
+    {
+      "term": "fiat",
+      "weight": 5.0582
+    },
+    {
+      "term": "currency",
+      "weight": 4.6552
+    },
+    {
+      "term": "holding",
+      "weight": 4.0287
+    },
+    {
+      "term": "fiat currencies",
+      "weight": 3.8429
+    },
+    {
+      "term": "multiple currencies",
+      "weight": 3.5968
+    }
+  ],
+  "get_disposable_virtual_card": [
+    {
+      "term": "disposable",
+      "weight": 11.3858
+    },
+    {
+      "term": "virtual",
+      "weight": 6.0937
+    },
+    {
+      "term": "disposable virtual",
+      "weight": 5.5608
+    },
+    {
+      "term": "virtual card",
+      "weight": 4.8469
+    },
+    {
+      "term": "disposable cards",
+      "weight": 4.3291
+    },
+    {
+      "term": "card for",
+      "weight": 3.5119
+    },
+    {
+      "term": "cards",
+      "weight": 3.4724
+    },
+    {
+      "term": "disposable card",
+      "weight": 3.4152
+    }
+  ],
+  "get_physical_card": [
+    {
+      "term": "pin",
+      "weight": 14.0889
+    },
+    {
+      "term": "my pin",
+      "weight": 5.9923
+    },
+    {
+      "term": "the pin",
+      "weight": 5.4824
+    },
+    {
+      "term": "card pin",
+      "weight": 5.4408
+    },
+    {
+      "term": "find my",
+      "weight": 3.5343
+    },
+    {
+      "term": "get",
+      "weight": 2.6588
+    },
+    {
+      "term": "started",
+      "weight": 2.4179
+    },
+    {
+      "term": "find",
+      "weight": 2.3918
+    }
+  ],
+  "getting_spare_card": [
+    {
+      "term": "cards",
+      "weight": 8.6609
+    },
+    {
+      "term": "another card",
+      "weight": 6.3255
+    },
+    {
+      "term": "second card",
+      "weight": 5.5203
+    },
+    {
+      "term": "card",
+      "weight": 5.4617
+    },
+    {
+      "term": "another",
+      "weight": 5.2577
+    },
+    {
+      "term": "more",
+      "weight": 5.1347
+    },
+    {
+      "term": "second",
+      "weight": 5.0281
+    },
+    {
+      "term": "additional",
+      "weight": 4.8691
+    }
+  ],
+  "getting_virtual_card": [
+    {
+      "term": "virtual",
+      "weight": 11.8324
+    },
+    {
+      "term": "virtual card",
+      "weight": 8.4055
+    },
+    {
+      "term": "virtual cards",
+      "weight": 4.5323
+    },
+    {
+      "term": "to physical",
+      "weight": 3.0445
+    },
+    {
+      "term": "card",
+      "weight": 2.8363
+    },
+    {
+      "term": "order",
+      "weight": 2.7553
+    },
+    {
+      "term": "yet",
+      "weight": 2.5608
+    },
+    {
+      "term": "cards",
+      "weight": 2.5123
+    }
+  ],
+  "lost_or_stolen_card": [
+    {
+      "term": "stolen",
+      "weight": 8.3599
+    },
+    {
+      "term": "lost",
+      "weight": 6.4817
+    },
+    {
+      "term": "my card",
+      "weight": 5.5243
+    },
+    {
+      "term": "card",
+      "weight": 5.4922
+    },
+    {
+      "term": "lost my",
+      "weight": 3.7231
+    },
+    {
+      "term": "missing",
+      "weight": 3.6805
+    },
+    {
+      "term": "stolen card",
+      "weight": 3.1995
+    },
+    {
+      "term": "been stolen",
+      "weight": 3.0968
+    }
+  ],
+  "lost_or_stolen_phone": [
+    {
+      "term": "phone",
+      "weight": 10.3182
+    },
+    {
+      "term": "my phone",
+      "weight": 8.385
+    },
+    {
+      "term": "stolen",
+      "weight": 5.5371
+    },
+    {
+      "term": "mugged",
+      "weight": 3.5335
+    },
+    {
+      "term": "access",
+      "weight": 3.4734
+    },
+    {
+      "term": "phone is",
+      "weight": 3.3867
+    },
+    {
+      "term": "lost",
+      "weight": 3.3474
+    },
+    {
+      "term": "app",
+      "weight": 3.0864
+    }
+  ],
+  "order_physical_card": [
+    {
+      "term": "card",
+      "weight": 8.7524
+    },
+    {
+      "term": "physical",
+      "weight": 6.6253
+    },
+    {
+      "term": "cards",
+      "weight": 5.1667
+    },
+    {
+      "term": "physical card",
+      "weight": 4.8966
+    },
+    {
+      "term": "order",
+      "weight": 4.8631
+    },
+    {
+      "term": "order my",
+      "weight": 4.2846
+    },
+    {
+      "term": "where",
+      "weight": 3.9814
+    },
+    {
+      "term": "order card",
+      "weight": 3.8858
+    }
+  ],
+  "passcode_forgotten": [
+    {
+      "term": "passcode",
+      "weight": 11.1905
+    },
+    {
+      "term": "password",
+      "weight": 7.3783
+    },
+    {
+      "term": "my passcode",
+      "weight": 6.4963
+    },
+    {
+      "term": "code",
+      "weight": 6.405
+    },
+    {
+      "term": "my password",
+      "weight": 5.6047
+    },
+    {
+      "term": "the passcode",
+      "weight": 3.3598
+    },
+    {
+      "term": "reset",
+      "weight": 3.0952
+    },
+    {
+      "term": "access my",
+      "weight": 2.8685
+    }
+  ],
+  "pending_card_payment": [
+    {
+      "term": "pending",
+      "weight": 12.5409
+    },
+    {
+      "term": "payment",
+      "weight": 11.7334
+    },
+    {
+      "term": "through",
+      "weight": 3.6674
+    },
+    {
+      "term": "payment to",
+      "weight": 3.5905
+    },
+    {
+      "term": "as pending",
+      "weight": 3.5376
+    },
+    {
+      "term": "yet",
+      "weight": 3.1991
+    },
+    {
+      "term": "still",
+      "weight": 3.1489
+    },
+    {
+      "term": "pending payment",
+      "weight": 2.9922
+    }
+  ],
+  "pending_cash_withdrawal": [
+    {
+      "term": "withdrawal",
+      "weight": 9.041
+    },
+    {
+      "term": "pending",
+      "weight": 8.3533
+    },
+    {
+      "term": "cash",
+      "weight": 7.4705
+    },
+    {
+      "term": "atm",
+      "weight": 5.828
+    },
+    {
+      "term": "still",
+      "weight": 5.1882
+    },
+    {
+      "term": "cash withdrawal",
+      "weight": 4.1183
+    },
+    {
+      "term": "withdraw",
+      "weight": 3.6727
+    },
+    {
+      "term": "earlier",
+      "weight": 3.0917
+    }
+  ],
+  "pending_top_up": [
+    {
+      "term": "pending",
+      "weight": 7.2209
+    },
+    {
+      "term": "up",
+      "weight": 6.3681
+    },
+    {
+      "term": "top",
+      "weight": 6.2169
+    },
+    {
+      "term": "top up",
+      "weight": 5.6978
+    },
+    {
+      "term": "my top",
+      "weight": 5.5026
+    },
+    {
+      "term": "through",
+      "weight": 4.4138
+    },
+    {
+      "term": "topped",
+      "weight": 3.8109
+    },
+    {
+      "term": "added",
+      "weight": 3.7634
+    }
+  ],
+  "pending_transfer": [
+    {
+      "term": "pending",
+      "weight": 11.7044
+    },
+    {
+      "term": "transfer",
+      "weight": 9.4405
+    },
+    {
+      "term": "money transfer",
+      "weight": 5.0524
+    },
+    {
+      "term": "eu",
+      "weight": 3.3525
+    },
+    {
+      "term": "my transfer",
+      "weight": 3.3362
+    },
+    {
+      "term": "how long",
+      "weight": 3.1656
+    },
+    {
+      "term": "still",
+      "weight": 3.095
+    },
+    {
+      "term": "long",
+      "weight": 3.0464
+    }
+  ],
+  "pin_blocked": [
+    {
+      "term": "pin",
+      "weight": 10.7474
+    },
+    {
+      "term": "my pin",
+      "weight": 6.9926
+    },
+    {
+      "term": "blocked",
+      "weight": 6.8282
+    },
+    {
+      "term": "unblocked",
+      "weight": 5.4322
+    },
+    {
+      "term": "unblock",
+      "weight": 5.1444
+    },
+    {
+      "term": "unblock my",
+      "weight": 4.3071
+    },
+    {
+      "term": "wrong",
+      "weight": 3.0573
+    },
+    {
+      "term": "pin tries",
+      "weight": 2.7166
+    }
+  ],
+  "receiving_money": [
+    {
+      "term": "salary",
+      "weight": 6.6357
+    },
+    {
+      "term": "my salary",
+      "weight": 5.9884
+    },
+    {
+      "term": "friend",
+      "weight": 4.523
+    },
+    {
+      "term": "gbp",
+      "weight": 4.4419
+    },
+    {
+      "term": "in gbp",
+      "weight": 4.1072
+    },
+    {
+      "term": "receive",
+      "weight": 3.8734
+    },
+    {
+      "term": "me money",
+      "weight": 3.8186
+    },
+    {
+      "term": "send",
+      "weight": 3.7269
+    }
+  ],
+  "Refund_not_showing_up": [
+    {
+      "term": "refund",
+      "weight": 16.0961
+    },
+    {
+      "term": "my refund",
+      "weight": 6.704
+    },
+    {
+      "term": "requested",
+      "weight": 3.8053
+    },
+    {
+      "term": "my statement",
+      "weight": 3.537
+    },
+    {
+      "term": "statement",
+      "weight": 3.4264
+    },
+    {
+      "term": "return",
+      "weight": 3.0881
+    },
+    {
+      "term": "refund but",
+      "weight": 3.0207
+    },
+    {
+      "term": "returned",
+      "weight": 3.0177
+    }
+  ],
+  "request_refund": [
+    {
+      "term": "refund",
+      "weight": 12.1088
+    },
+    {
+      "term": "purchase",
+      "weight": 6.3072
+    },
+    {
+      "term": "item",
+      "weight": 5.8676
+    },
+    {
+      "term": "product",
+      "weight": 4.5729
+    },
+    {
+      "term": "refunded",
+      "weight": 4.4236
+    },
+    {
+      "term": "my order",
+      "weight": 4.3656
+    },
+    {
+      "term": "want",
+      "weight": 4.1113
+    },
+    {
+      "term": "return",
+      "weight": 4.1023
+    }
+  ],
+  "reverted_card_payment?": [
+    {
+      "term": "payment",
+      "weight": 10.5198
+    },
+    {
+      "term": "reverted",
+      "weight": 8.1583
+    },
+    {
+      "term": "cancelled",
+      "weight": 6.4081
+    },
+    {
+      "term": "card payment",
+      "weight": 5.2395
+    },
+    {
+      "term": "back",
+      "weight": 5.0634
+    },
+    {
+      "term": "my payment",
+      "weight": 4.4599
+    },
+    {
+      "term": "already",
+      "weight": 4.1497
+    },
+    {
+      "term": "weeks",
+      "weight": 3.6945
+    }
+  ],
+  "supported_cards_and_currencies": [
+    {
+      "term": "cards",
+      "weight": 4.7177
+    },
+    {
+      "term": "american express",
+      "weight": 4.3308
+    },
+    {
+      "term": "support",
+      "weight": 4.2967
+    },
+    {
+      "term": "american",
+      "weight": 4.2305
+    },
+    {
+      "term": "accept",
+      "weight": 4.2255
+    },
+    {
+      "term": "you accept",
+      "weight": 4.2085
+    },
+    {
+      "term": "express",
+      "weight": 4.0878
+    },
+    {
+      "term": "currencies",
+      "weight": 4.0347
+    }
+  ],
+  "terminate_account": [
+    {
+      "term": "account",
+      "weight": 9.0986
+    },
+    {
+      "term": "delete",
+      "weight": 6.8828
+    },
+    {
+      "term": "my account",
+      "weight": 6.4111
+    },
+    {
+      "term": "close",
+      "weight": 5.0566
+    },
+    {
+      "term": "close my",
+      "weight": 3.47
+    },
+    {
+      "term": "to delete",
+      "weight": 3.3444
+    },
+    {
+      "term": "terminate",
+      "weight": 3.1356
+    },
+    {
+      "term": "want",
+      "weight": 3.1167
+    }
+  ],
+  "top_up_by_bank_transfer_charge": [
+    {
+      "term": "transfer",
+      "weight": 8.4653
+    },
+    {
+      "term": "swift",
+      "weight": 7.1559
+    },
+    {
+      "term": "sepa",
+      "weight": 5.0276
+    },
+    {
+      "term": "transfers",
+      "weight": 4.4905
+    },
+    {
+      "term": "cost",
+      "weight": 4.2504
+    },
+    {
+      "term": "charge",
+      "weight": 3.8901
+    },
+    {
+      "term": "receiving",
+      "weight": 3.8112
+    },
+    {
+      "term": "receiving money",
+      "weight": 3.3383
+    }
+  ],
+  "top_up_by_card_charge": [
+    {
+      "term": "us",
+      "weight": 5.0929
+    },
+    {
+      "term": "top",
+      "weight": 4.9447
+    },
+    {
+      "term": "fees",
+      "weight": 4.6086
+    },
+    {
+      "term": "international card",
+      "weight": 4.4804
+    },
+    {
+      "term": "topping",
+      "weight": 4.2224
+    },
+    {
+      "term": "card",
+      "weight": 4.1281
+    },
+    {
+      "term": "up",
+      "weight": 4.1077
+    },
+    {
+      "term": "charge",
+      "weight": 4.0672
+    }
+  ],
+  "top_up_by_cash_or_cheque": [
+    {
+      "term": "cheque",
+      "weight": 9.2734
+    },
+    {
+      "term": "check",
+      "weight": 7.1729
+    },
+    {
+      "term": "cash",
+      "weight": 6.3771
+    },
+    {
+      "term": "top up",
+      "weight": 4.6994
+    },
+    {
+      "term": "up",
+      "weight": 4.5598
+    },
+    {
+      "term": "top",
+      "weight": 4.475
+    },
+    {
+      "term": "to top",
+      "weight": 4.3553
+    },
+    {
+      "term": "with cash",
+      "weight": 3.487
+    }
+  ],
+  "top_up_failed": [
+    {
+      "term": "up",
+      "weight": 6.6929
+    },
+    {
+      "term": "topup",
+      "weight": 5.9269
+    },
+    {
+      "term": "top",
+      "weight": 5.5704
+    },
+    {
+      "term": "top up",
+      "weight": 5.383
+    },
+    {
+      "term": "my top",
+      "weight": 5.247
+    },
+    {
+      "term": "failed",
+      "weight": 4.2033
+    },
+    {
+      "term": "worked",
+      "weight": 4.1025
+    },
+    {
+      "term": "money added",
+      "weight": 3.7078
+    }
+  ],
+  "top_up_limits": [
+    {
+      "term": "limit",
+      "weight": 8.0142
+    },
+    {
+      "term": "top",
+      "weight": 6.7243
+    },
+    {
+      "term": "limits",
+      "weight": 5.4546
+    },
+    {
+      "term": "can top",
+      "weight": 5.3032
+    },
+    {
+      "term": "up",
+      "weight": 4.7078
+    },
+    {
+      "term": "top up",
+      "weight": 4.4101
+    },
+    {
+      "term": "amount",
+      "weight": 4.1264
+    },
+    {
+      "term": "ups",
+      "weight": 4.0837
+    }
+  ],
+  "top_up_reverted": [
+    {
+      "term": "reverted",
+      "weight": 6.929
+    },
+    {
+      "term": "my top",
+      "weight": 6.2809
+    },
+    {
+      "term": "top",
+      "weight": 5.9773
+    },
+    {
+      "term": "up",
+      "weight": 5.1369
+    },
+    {
+      "term": "cancelled",
+      "weight": 4.8888
+    },
+    {
+      "term": "top up",
+      "weight": 4.7635
+    },
+    {
+      "term": "topup",
+      "weight": 3.716
+    },
+    {
+      "term": "disappeared",
+      "weight": 3.6893
+    }
+  ],
+  "topping_up_by_card": [
+    {
+      "term": "up",
+      "weight": 6.5704
+    },
+    {
+      "term": "top",
+      "weight": 5.4748
+    },
+    {
+      "term": "credit card",
+      "weight": 4.8276
+    },
+    {
+      "term": "top up",
+      "weight": 4.7722
+    },
+    {
+      "term": "my wallet",
+      "weight": 4.6067
+    },
+    {
+      "term": "wallet",
+      "weight": 4.5803
+    },
+    {
+      "term": "credit",
+      "weight": 4.1046
+    },
+    {
+      "term": "money",
+      "weight": 4.088
+    }
+  ],
+  "transaction_charged_twice": [
+    {
+      "term": "twice",
+      "weight": 9.8094
+    },
+    {
+      "term": "duplicate",
+      "weight": 7.0948
+    },
+    {
+      "term": "charged",
+      "weight": 5.5606
+    },
+    {
+      "term": "duplicated",
+      "weight": 5.3338
+    },
+    {
+      "term": "double",
+      "weight": 5.278
+    },
+    {
+      "term": "times",
+      "weight": 4.7531
+    },
+    {
+      "term": "transaction",
+      "weight": 4.6092
+    },
+    {
+      "term": "charged twice",
+      "weight": 4.4506
+    }
+  ],
+  "transfer_fee_charged": [
+    {
+      "term": "transfer",
+      "weight": 9.2757
+    },
+    {
+      "term": "fee",
+      "weight": 8.9801
+    },
+    {
+      "term": "transferring",
+      "weight": 4.6501
+    },
+    {
+      "term": "transfers",
+      "weight": 4.6187
+    },
+    {
+      "term": "fees",
+      "weight": 4.3469
+    },
+    {
+      "term": "free",
+      "weight": 4.3389
+    },
+    {
+      "term": "charged",
+      "weight": 4.0345
+    },
+    {
+      "term": "why",
+      "weight": 3.8946
+    }
+  ],
+  "transfer_into_account": [
+    {
+      "term": "bank",
+      "weight": 7.2914
+    },
+    {
+      "term": "transfer",
+      "weight": 6.7603
+    },
+    {
+      "term": "account",
+      "weight": 5.8536
+    },
+    {
+      "term": "money",
+      "weight": 5.1404
+    },
+    {
+      "term": "transferring",
+      "weight": 4.222
+    },
+    {
+      "term": "bank transfer",
+      "weight": 4.1662
+    },
+    {
+      "term": "do top",
+      "weight": 4.1614
+    },
+    {
+      "term": "how",
+      "weight": 3.7093
+    }
+  ],
+  "transfer_not_received_by_recipient": [
+    {
+      "term": "transaction",
+      "weight": 7.3673
+    },
+    {
+      "term": "friend",
+      "weight": 5.7917
+    },
+    {
+      "term": "sent",
+      "weight": 5.5541
+    },
+    {
+      "term": "transfer",
+      "weight": 4.6829
+    },
+    {
+      "term": "money",
+      "weight": 4.609
+    },
+    {
+      "term": "recipient",
+      "weight": 4.311
+    },
+    {
+      "term": "arrive",
+      "weight": 4.1752
+    },
+    {
+      "term": "for transfer",
+      "weight": 3.9051
+    }
+  ],
+  "transfer_timing": [
+    {
+      "term": "transfer",
+      "weight": 7.5421
+    },
+    {
+      "term": "europe",
+      "weight": 5.11
+    },
+    {
+      "term": "transfer from",
+      "weight": 4.205
+    },
+    {
+      "term": "in my",
+      "weight": 3.9699
+    },
+    {
+      "term": "from europe",
+      "weight": 3.8416
+    },
+    {
+      "term": "china",
+      "weight": 3.8029
+    },
+    {
+      "term": "transfer something",
+      "weight": 3.7707
+    },
+    {
+      "term": "my account",
+      "weight": 3.767
+    }
+  ],
+  "unable_to_verify_identity": [
+    {
+      "term": "identity",
+      "weight": 5.8611
+    },
+    {
+      "term": "my identity",
+      "weight": 5.4297
+    },
+    {
+      "term": "my id",
+      "weight": 5.0868
+    },
+    {
+      "term": "identification",
+      "weight": 4.97
+    },
+    {
+      "term": "id",
+      "weight": 4.6513
+    },
+    {
+      "term": "verified",
+      "weight": 4.6308
+    },
+    {
+      "term": "app",
+      "weight": 4.3514
+    },
+    {
+      "term": "the app",
+      "weight": 3.968
+    }
+  ],
+  "verify_my_identity": [
+    {
+      "term": "identity",
+      "weight": 10.035
+    },
+    {
+      "term": "id",
+      "weight": 5.8136
+    },
+    {
+      "term": "the identity",
+      "weight": 4.6296
+    },
+    {
+      "term": "my identity",
+      "weight": 4.4067
+    },
+    {
+      "term": "what",
+      "weight": 4.1986
+    },
+    {
+      "term": "verify my",
+      "weight": 3.8443
+    },
+    {
+      "term": "documents",
+      "weight": 3.7761
+    },
+    {
+      "term": "prove",
+      "weight": 3.7603
+    }
+  ],
+  "verify_source_of_funds": [
+    {
+      "term": "funds",
+      "weight": 7.5621
+    },
+    {
+      "term": "where",
+      "weight": 6.8768
+    },
+    {
+      "term": "source",
+      "weight": 6.1154
+    },
+    {
+      "term": "from",
+      "weight": 4.9415
+    },
+    {
+      "term": "my funds",
+      "weight": 4.904
+    },
+    {
+      "term": "source of",
+      "weight": 4.3015
+    },
+    {
+      "term": "money",
+      "weight": 3.3816
+    },
+    {
+      "term": "to trace",
+      "weight": 2.9685
+    }
+  ],
+  "verify_top_up": [
+    {
+      "term": "verify",
+      "weight": 7.4663
+    },
+    {
+      "term": "verification",
+      "weight": 6.6908
+    },
+    {
+      "term": "top",
+      "weight": 6.5136
+    },
+    {
+      "term": "top up",
+      "weight": 5.6788
+    },
+    {
+      "term": "code",
+      "weight": 5.4348
+    },
+    {
+      "term": "up",
+      "weight": 4.9959
+    },
+    {
+      "term": "verified",
+      "weight": 4.8952
+    },
+    {
+      "term": "verifying",
+      "weight": 4.6296
+    }
+  ],
+  "virtual_card_not_working": [
+    {
+      "term": "virtual",
+      "weight": 7.0983
+    },
+    {
+      "term": "virtual card",
+      "weight": 6.1135
+    },
+    {
+      "term": "my virtual",
+      "weight": 5.1137
+    },
+    {
+      "term": "my disposable",
+      "weight": 5.0097
+    },
+    {
+      "term": "work",
+      "weight": 4.1873
+    },
+    {
+      "term": "disposable",
+      "weight": 3.8156
+    },
+    {
+      "term": "card to",
+      "weight": 3.2991
+    },
+    {
+      "term": "disposable card",
+      "weight": 2.9512
+    }
+  ],
+  "visa_or_mastercard": [
+    {
+      "term": "mastercard",
+      "weight": 10.6349
+    },
+    {
+      "term": "visa",
+      "weight": 9.2866
+    },
+    {
+      "term": "choose",
+      "weight": 5.0232
+    },
+    {
+      "term": "visa card",
+      "weight": 4.6155
+    },
+    {
+      "term": "prefer",
+      "weight": 4.4788
+    },
+    {
+      "term": "get visa",
+      "weight": 3.1983
+    },
+    {
+      "term": "can choose",
+      "weight": 2.8911
+    },
+    {
+      "term": "type",
+      "weight": 2.8307
+    }
+  ],
+  "why_verify_identity": [
+    {
+      "term": "identity",
+      "weight": 9.041
+    },
+    {
+      "term": "verification",
+      "weight": 4.8094
+    },
+    {
+      "term": "my identity",
+      "weight": 4.6054
+    },
+    {
+      "term": "use my",
+      "weight": 4.5603
+    },
+    {
+      "term": "why",
+      "weight": 4.241
+    },
+    {
+      "term": "identify",
+      "weight": 3.8757
+    },
+    {
+      "term": "verifying",
+      "weight": 3.8645
+    },
+    {
+      "term": "identity check",
+      "weight": 3.8342
+    }
+  ],
+  "wrong_amount_of_cash_received": [
+    {
+      "term": "amount",
+      "weight": 7.4655
+    },
+    {
+      "term": "cash",
+      "weight": 6.1763
+    },
+    {
+      "term": "atm",
+      "weight": 5.5933
+    },
+    {
+      "term": "100",
+      "weight": 5.5772
+    },
+    {
+      "term": "my cash",
+      "weight": 5.402
+    },
+    {
+      "term": "20",
+      "weight": 4.6783
+    },
+    {
+      "term": "only",
+      "weight": 4.2702
+    },
+    {
+      "term": "the atm",
+      "weight": 3.8393
+    }
+  ],
+  "wrong_exchange_rate_for_cash_withdrawal": [
+    {
+      "term": "cash",
+      "weight": 7.1529
+    },
+    {
+      "term": "rate",
+      "weight": 6.5951
+    },
+    {
+      "term": "exchange",
+      "weight": 5.805
+    },
+    {
+      "term": "exchange rate",
+      "weight": 5.5234
+    },
+    {
+      "term": "the exchange",
+      "weight": 4.6409
+    },
+    {
+      "term": "currency",
+      "weight": 4.1275
+    },
+    {
+      "term": "holiday",
+      "weight": 4.0772
+    },
+    {
+      "term": "wrong",
+      "weight": 3.7685
+    }
+  ]
+}
