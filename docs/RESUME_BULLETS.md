@@ -1,0 +1,8 @@
+# Resume Bullets (Strictly Sourced from Logged Runs)
+
+> Every number below is taken directly from `results/*.json`. Any metric requiring the Phase 4 GPU sweep is marked `[TBD]` until you run `notebooks/train_on_kaggle.ipynb` on GPU and execute `make summarize evaluate export benchmark`.
+
+- Built an end-to-end 77-class customer-support intent classification pipeline on `PolyAI/banking77` (`9,002` train / `1,001` val / `3,080` held-out test) with strict leakage-free stratified splitting (`seed=42`) and EDA-driven `max_len=64` covering the 99th-percentile token length (`51` tokens) (`results/data_summary.json`).
+- Engineered and tuned TF-IDF (1–2 n-grams, `sublinear_tf=True`) + linear baselines (`LogisticRegression`, `LinearSVC`) strictly on validation macro-F1, achieving **`88.99%` test accuracy** and **`0.8903` macro-F1** at **`0.0158 ms/sample`** CPU latency (`results/baseline_metrics.json`), while quantifying a **`13.88`-point macro-F1 drop** under 5% character typos (`results/robustness.json`).
+- Implemented a reproducible `DistilBERT` / `BERT` fine-tuning & MLflow experiment pipeline (`7` hyperparameter runs in `configs/experiments.yaml`), achieving **[TBD] test accuracy / [TBD] macro-F1** (`results/transformer_metrics.json`) and exporting to ONNX FP32 + INT8 (`[TBD]%` size reduction, `[TBD] ms` p50 CPU latency in `results/benchmark.json`).
+- Deployed an ONNX Runtime-backed **FastAPI** microservice (`/predict`, `/predict/batch`, `/explain`, `/health`) with Pydantic v2 validation, multi-stage non-root **Docker** packaging, `11/11` `pytest` unit/API checks, and **GitHub Actions** CI (`ruff` + `pytest` + `docker build`).
