@@ -1,0 +1,13 @@
+seed: 42
+model_name: distilbert-base-uncased
+max_len: 64
+epochs: 4
+batch_size: 32
+eval_batch_size: 64
+lr: 5.0e-5
+weight_decay: 0.01
+warmup_ratio: 0.1
+early_stopping_patience: 2
+device: auto
+mlflow_experiment: banking77
+output_dir: models/checkpoints

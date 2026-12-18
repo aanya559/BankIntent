@@ -1,0 +1,38 @@
+experiment_name: banking77
+base_config: configs/transformer.yaml
+runs:
+  - run_name: distilbert_lr2e5_ep3_bs32
+    model_name: distilbert-base-uncased
+    lr: 2.0e-5
+    epochs: 3
+    batch_size: 32
+  - run_name: distilbert_lr2e5_ep5_bs32
+    model_name: distilbert-base-uncased
+    lr: 2.0e-5
+    epochs: 5
+    batch_size: 32
+  - run_name: distilbert_lr5e5_ep3_bs32
+    model_name: distilbert-base-uncased
+    lr: 5.0e-5
+    epochs: 3
+    batch_size: 32
+  - run_name: distilbert_lr5e5_ep5_bs32
+    model_name: distilbert-base-uncased
+    lr: 5.0e-5
+    epochs: 5
+    batch_size: 32
+  - run_name: distilbert_lr5e5_ep4_bs16
+    model_name: distilbert-base-uncased
+    lr: 5.0e-5
+    epochs: 4
+    batch_size: 16
+  - run_name: distilbert_lr3e5_ep5_bs16
+    model_name: distilbert-base-uncased
+    lr: 3.0e-5
+    epochs: 5
+    batch_size: 16
+  - run_name: bert_base_lr3e5_ep4_bs32
+    model_name: bert-base-uncased
+    lr: 3.0e-5
+    epochs: 4
+    batch_size: 32
