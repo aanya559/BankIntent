@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/banking77/__init__.py
+src/banking77/config.py
+src/banking77/data.py
+src/banking77/utils.py
+src/banking77_intent_mlops.egg-info/PKG-INFO
+src/banking77_intent_mlops.egg-info/SOURCES.txt
+src/banking77_intent_mlops.egg-info/dependency_links.txt
+src/banking77_intent_mlops.egg-info/top_level.txt
+tests/test_data.py

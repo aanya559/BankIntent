@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: banking77-intent-mlops
+Version: 0.1.0
+Summary: End-to-end NLP intent classification system on Banking77 with MLOps, ONNX optimization, and FastAPI serving.
+Requires-Python: >=3.11

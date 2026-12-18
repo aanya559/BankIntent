@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Experiment tracking & large artifacts
+mlruns/
+mlartifacts/
+models/
+data/
+*.onnx
+*.joblib
+*.pt
+*.bin
+*.safetensors
+
+# Caches & logs
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.log
+catboost_info/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
