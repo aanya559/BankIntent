@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import inspect
 import time
 from pathlib import Path
 from typing import Any
@@ -173,28 +174,37 @@ def train_transformer(
     run_output_dir = base_output_dir / run_name
     run_output_dir.mkdir(parents=True, exist_ok=True)
 
-    training_args = TrainingArguments(
-        output_dir=str(run_output_dir),
-        eval_strategy="epoch",
-        save_strategy="epoch",
-        logging_strategy="epoch",
-        learning_rate=lr,
-        per_device_train_batch_size=batch_size,
-        per_device_eval_batch_size=eval_batch_size,
-        num_train_epochs=epochs,
-        weight_decay=weight_decay,
-        warmup_ratio=warmup_ratio,
-        fp16=use_cuda,
-        use_cpu=not use_cuda,
-        load_best_model_at_end=True,
-        metric_for_best_model="macro_f1",
-        greater_is_better=True,
-        save_total_limit=1,
-        seed=seed,
-        data_seed=seed,
-        report_to="none",
-        disable_tqdm=False,
-    )
+    ta_params = inspect.signature(TrainingArguments.__init__).parameters
+    ta_kwargs: dict[str, Any] = {
+        "output_dir": str(run_output_dir),
+        "save_strategy": "epoch",
+        "logging_strategy": "epoch",
+        "learning_rate": lr,
+        "per_device_train_batch_size": batch_size,
+        "per_device_eval_batch_size": eval_batch_size,
+        "num_train_epochs": epochs,
+        "weight_decay": weight_decay,
+        "warmup_ratio": warmup_ratio,
+        "fp16": use_cuda,
+        "load_best_model_at_end": True,
+        "metric_for_best_model": "macro_f1",
+        "greater_is_better": True,
+        "save_total_limit": 1,
+        "seed": seed,
+        "data_seed": seed,
+        "report_to": "none",
+        "disable_tqdm": False,
+    }
+    if "eval_strategy" in ta_params:
+        ta_kwargs["eval_strategy"] = "epoch"
+    else:
+        ta_kwargs["evaluation_strategy"] = "epoch"
+    if "use_cpu" in ta_params:
+        ta_kwargs["use_cpu"] = not use_cuda
+    else:
+        ta_kwargs["no_cuda"] = not use_cuda
+
+    training_args = TrainingArguments(**ta_kwargs)
 
     data_collator = DataCollatorWithPadding(tokenizer=tokenizer)
 
@@ -229,19 +239,25 @@ def train_transformer(
             }
         )
 
-        trainer = Trainer(
-            model=model,
-            args=training_args,
-            train_dataset=train_ds,
-            eval_dataset=val_ds,
-            processing_class=tokenizer,
-            data_collator=data_collator,
-            compute_metrics=compute_trainer_metrics,
-            callbacks=[
+        trainer_params = inspect.signature(Trainer.__init__).parameters
+        trainer_kwargs: dict[str, Any] = {
+            "model": model,
+            "args": training_args,
+            "train_dataset": train_ds,
+            "eval_dataset": val_ds,
+            "data_collator": data_collator,
+            "compute_metrics": compute_trainer_metrics,
+            "callbacks": [
                 EarlyStoppingCallback(early_stopping_patience=patience),
                 MlflowEpochLoggerCallback(),
             ],
-        )
+        }
+        if "processing_class" in trainer_params:
+            trainer_kwargs["processing_class"] = tokenizer
+        else:
+            trainer_kwargs["tokenizer"] = tokenizer
+
+        trainer = Trainer(**trainer_kwargs)
 
         trainer.train()
         train_time_sec = round(time.perf_counter() - t0, 2)

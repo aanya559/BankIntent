@@ -37,9 +37,13 @@ def load_banking77(dataset_id: str = DATASET_ID) -> DatasetDict:
     logger.info("Loading dataset '%s' from Hugging Face Hub...", dataset_id)
     try:
         ds = load_dataset(dataset_id)
-    except ValueError:
-        # Older/script-based datasets in datasets>=3.0 require explicit trust_remote_code
-        ds = load_dataset(dataset_id, trust_remote_code=True)
+    except Exception:
+        try:
+            # Older/script-based datasets in datasets==3.x require explicit trust_remote_code
+            ds = load_dataset(dataset_id, trust_remote_code=True)
+        except Exception:
+            # datasets>=4.x dropped Python dataset scripts; load HF auto-converted parquet branch
+            ds = load_dataset(dataset_id, revision="refs/convert/parquet")
     if not isinstance(ds, DatasetDict):
         raise TypeError(f"Expected DatasetDict, got {type(ds).__name__}")
     return ds
