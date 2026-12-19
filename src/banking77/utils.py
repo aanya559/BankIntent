@@ -1,4 +1,3 @@
-```python
 """Shared logging, seeding, hardware detection, and JSON/git utilities."""
 
 from __future__ import annotations
@@ -95,4 +94,3 @@ def load_json(path: str | Path) -> Any:
     """Load JSON file from disk."""
     with Path(path).open("r", encoding="utf-8") as fh:
         return json.load(fh)
-```
