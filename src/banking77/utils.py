@@ -40,7 +40,7 @@ def set_seed(seed: int = 42) -> None:
         torch.cuda.manual_seed_all(seed)
 
 
-def resolve_device(preference: str = "auto") -> torch.device:
+def resolve_device(preference: str = "auto") -> "torch.device":
     """Resolve computation device automatically ('auto', 'cuda', or 'cpu')."""
     import torch
     if preference == "cpu":
