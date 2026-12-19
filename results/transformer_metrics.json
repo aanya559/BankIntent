@@ -1,0 +1,13 @@
+{
+  "run_name": "distilbert_lr5e5_ep5_bs32",
+  "model_name": "distilbert-base-uncased",
+  "device": "cuda",
+  "test_metrics": {
+    "accuracy": 0.9208,
+    "macro_f1": 0.9208,
+    "weighted_f1": 0.9208
+  },
+  "training_time_sec": 132.54,
+  "inference_ms_per_sample": 1.3362,
+  "model_size_mb": 256.557
+}

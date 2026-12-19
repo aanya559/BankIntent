@@ -1,0 +1,334 @@
+[
+  {
+    "test_index":0,
+    "text":"How do I locate my card?",
+    "correct":true,
+    "true_label":"card_arrival",
+    "predicted_label":"card_arrival",
+    "confidence":0.3869,
+    "method":"shap",
+    "top_tokens":[
+      {
+        "token":"card",
+        "weight":0.127
+      },
+      {
+        "token":"?",
+        "weight":0.1008
+      },
+      {
+        "token":"locate ",
+        "weight":0.0974
+      },
+      {
+        "token":"my ",
+        "weight":0.0847
+      },
+      {
+        "token":"How ",
+        "weight":-0.0676
+      },
+      {
+        "token":"I ",
+        "weight":0.0651
+      },
+      {
+        "token":"do ",
+        "weight":-0.0346
+      }
+    ]
+  },
+  {
+    "test_index":1,
+    "text":"I still have not received my new card, I ordered over a week ago.",
+    "correct":true,
+    "true_label":"card_arrival",
+    "predicted_label":"card_arrival",
+    "confidence":0.9802,
+    "method":"shap",
+    "top_tokens":[
+      {
+        "token":"card",
+        "weight":0.3514
+      },
+      {
+        "token":"my ",
+        "weight":0.1546
+      },
+      {
+        "token":"new ",
+        "weight":0.1546
+      },
+      {
+        "token":"received ",
+        "weight":0.0648
+      },
+      {
+        "token":"still ",
+        "weight":0.0582
+      },
+      {
+        "token":"not ",
+        "weight":0.0547
+      },
+      {
+        "token":"have ",
+        "weight":0.0359
+      },
+      {
+        "token":", ",
+        "weight":0.02
+      }
+    ]
+  },
+  {
+    "test_index":2,
+    "text":"I ordered a card but it has not arrived. Help please!",
+    "correct":true,
+    "true_label":"card_arrival",
+    "predicted_label":"card_arrival",
+    "confidence":0.862,
+    "method":"shap",
+    "top_tokens":[
+      {
+        "token":"card ",
+        "weight":0.3697
+      },
+      {
+        "token":"arrived",
+        "weight":0.3375
+      },
+      {
+        "token":"not ",
+        "weight":0.1427
+      },
+      {
+        "token":"but ",
+        "weight":-0.0339
+      },
+      {
+        "token":"it ",
+        "weight":0.0278
+      },
+      {
+        "token":"has ",
+        "weight":0.0278
+      },
+      {
+        "token":"ordered ",
+        "weight":-0.007
+      },
+      {
+        "token":"a ",
+        "weight":-0.007
+      }
+    ]
+  },
+  {
+    "test_index":4,
+    "text":"My card has not arrived yet.",
+    "correct":true,
+    "true_label":"card_arrival",
+    "predicted_label":"card_arrival",
+    "confidence":0.9804,
+    "method":"shap",
+    "top_tokens":[
+      {
+        "token":"card ",
+        "weight":0.468
+      },
+      {
+        "token":"arrived ",
+        "weight":0.2224
+      },
+      {
+        "token":"yet",
+        "weight":0.2134
+      },
+      {
+        "token":"not ",
+        "weight":0.0505
+      },
+      {
+        "token":"My ",
+        "weight":0.0234
+      },
+      {
+        "token":".",
+        "weight":-0.0194
+      },
+      {
+        "token":"has ",
+        "weight":0.0081
+      }
+    ]
+  },
+  {
+    "test_index":3,
+    "text":"Is there a way to know when my card will arrive?",
+    "correct":false,
+    "true_label":"card_arrival",
+    "predicted_label":"card_delivery_estimate",
+    "confidence":0.7461,
+    "method":"shap",
+    "top_tokens":[
+      {
+        "token":"arrive",
+        "weight":0.2635
+      },
+      {
+        "token":"will ",
+        "weight":0.1806
+      },
+      {
+        "token":"?",
+        "weight":0.1081
+      },
+      {
+        "token":"way ",
+        "weight":0.0484
+      },
+      {
+        "token":"when ",
+        "weight":0.0448
+      },
+      {
+        "token":"card ",
+        "weight":0.026
+      },
+      {
+        "token":"my ",
+        "weight":0.0254
+      },
+      {
+        "token":"to ",
+        "weight":0.0248
+      }
+    ]
+  },
+  {
+    "test_index":5,
+    "text":"When will I get my card?",
+    "correct":false,
+    "true_label":"card_arrival",
+    "predicted_label":"card_delivery_estimate",
+    "confidence":0.9523,
+    "method":"shap",
+    "top_tokens":[
+      {
+        "token":"card",
+        "weight":0.4022
+      },
+      {
+        "token":"When ",
+        "weight":0.178
+      },
+      {
+        "token":"get ",
+        "weight":0.1344
+      },
+      {
+        "token":"will ",
+        "weight":0.0669
+      },
+      {
+        "token":"my ",
+        "weight":0.0589
+      },
+      {
+        "token":"I ",
+        "weight":0.054
+      },
+      {
+        "token":"?",
+        "weight":0.0482
+      }
+    ]
+  },
+  {
+    "test_index":11,
+    "text":"How long does a card delivery take?",
+    "correct":false,
+    "true_label":"card_arrival",
+    "predicted_label":"card_delivery_estimate",
+    "confidence":0.9425,
+    "method":"shap",
+    "top_tokens":[
+      {
+        "token":"long ",
+        "weight":0.4292
+      },
+      {
+        "token":"delivery ",
+        "weight":0.3072
+      },
+      {
+        "token":"take",
+        "weight":0.1377
+      },
+      {
+        "token":"How ",
+        "weight":0.0666
+      },
+      {
+        "token":"?",
+        "weight":-0.0407
+      },
+      {
+        "token":"a ",
+        "weight":0.0265
+      },
+      {
+        "token":"does ",
+        "weight":0.0022
+      },
+      {
+        "token":"card ",
+        "weight":0.0015
+      }
+    ]
+  },
+  {
+    "test_index":32,
+    "text":"How do I know when my card will arrive?",
+    "correct":false,
+    "true_label":"card_arrival",
+    "predicted_label":"card_delivery_estimate",
+    "confidence":0.8862,
+    "method":"shap",
+    "top_tokens":[
+      {
+        "token":"arrive",
+        "weight":0.3041
+      },
+      {
+        "token":"will ",
+        "weight":0.2318
+      },
+      {
+        "token":"my ",
+        "weight":0.0777
+      },
+      {
+        "token":"when ",
+        "weight":0.0647
+      },
+      {
+        "token":"card ",
+        "weight":0.0456
+      },
+      {
+        "token":"?",
+        "weight":0.0419
+      },
+      {
+        "token":"know ",
+        "weight":0.038
+      },
+      {
+        "token":"I ",
+        "weight":0.0349
+      }
+    ]
+  }
+]

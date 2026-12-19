@@ -6,6 +6,11 @@
         "accuracy": 0.8899,
         "macro_f1": 0.8903,
         "weighted_f1": 0.8903
+      },
+      "transformer": {
+        "accuracy": 0.9208,
+        "macro_f1": 0.9208,
+        "weighted_f1": 0.9208
       }
     },
     "lowercase": {
@@ -13,6 +18,11 @@
         "accuracy": 0.8899,
         "macro_f1": 0.8903,
         "weighted_f1": 0.8903
+      },
+      "transformer": {
+        "accuracy": 0.9208,
+        "macro_f1": 0.9208,
+        "weighted_f1": 0.9208
       }
     },
     "no_punctuation": {
@@ -20,6 +30,11 @@
         "accuracy": 0.8763,
         "macro_f1": 0.8764,
         "weighted_f1": 0.8764
+      },
+      "transformer": {
+        "accuracy": 0.9166,
+        "macro_f1": 0.9168,
+        "weighted_f1": 0.9168
       }
     },
     "char_typos_5pct": {
@@ -27,6 +42,11 @@
         "accuracy": 0.7503,
         "macro_f1": 0.7515,
         "weighted_f1": 0.7515
+      },
+      "transformer": {
+        "accuracy": 0.7386,
+        "macro_f1": 0.7441,
+        "weighted_f1": 0.7441
       }
     },
     "word_dropout_10pct": {
@@ -34,6 +54,11 @@
         "accuracy": 0.8458,
         "macro_f1": 0.8472,
         "weighted_f1": 0.8472
+      },
+      "transformer": {
+        "accuracy": 0.8494,
+        "macro_f1": 0.8509,
+        "weighted_f1": 0.8509
       }
     },
     "word_shuffle": {
@@ -41,6 +66,11 @@
         "accuracy": 0.8519,
         "macro_f1": 0.8507,
         "weighted_f1": 0.8507
+      },
+      "transformer": {
+        "accuracy": 0.8786,
+        "macro_f1": 0.8789,
+        "weighted_f1": 0.8789
       }
     }
   }

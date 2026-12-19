@@ -14,12 +14,12 @@ An end-to-end, reproducible NLP intent classification system on **Banking77** (`
 
 | Model / Variant | Test Accuracy | Test Macro-F1 | Train Time (s) | Batch-1 CPU Latency | Size (MB) | Source |
 |---|---:|---:|---:|---:|---:|---|
-| **TF-IDF (1–2g) + LogisticRegression (`C=10.0`)** | **0.8899** | **0.8903** | 6.96 | 0.0158 ms/sample | 6.00 | [`results/baseline_metrics.json`](results/baseline_metrics.json) |
-| **DistilBERT (Best Val Checkpoint)** | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | [`results/transformer_metrics.json`](results/transformer_metrics.json) |
-| **ONNX FP32 (CPU)** | `TBD` | `TBD` | — | `TBD` | `TBD` | [`results/benchmark.json`](results/benchmark.json) |
-| **ONNX INT8 Dynamic Quantized (CPU)** | `TBD` | `TBD` | — | `TBD` | `TBD` | [`results/benchmark.json`](results/benchmark.json) |
+| **TF-IDF (1–2g) + LogisticRegression (`C=10.0`)** | **0.8899** | **0.8903** | 14.41 | 0.0331 ms/sample | 6.00 | [`results/baseline_metrics.json`](results/baseline_metrics.json) |
+| **DistilBERT (`distilbert_lr5e5_ep5_bs32`, PyTorch CPU)** | **0.9208** | **0.9208** | 132.54 (T4) | 25.17 ms (p50) | 256.56 | [`results/transformer_metrics.json`](results/transformer_metrics.json) / [`results/benchmark.json`](results/benchmark.json) |
+| **ONNX FP32 (CPU, 4 threads)** | **0.9208** | **0.9208** | — | 11.41 ms (p50) | 255.76 | [`results/benchmark.json`](results/benchmark.json) |
+| **ONNX INT8 Dynamic Quantized (CPU, 4 threads)** | **0.9201** | **0.9202** | — | **4.96 ms (p50)** | **64.32** | [`results/benchmark.json`](results/benchmark.json) |
 
-> **GPU Training Step:** Full 7-run Transformer sweeps run in ~15–25 min on Kaggle/Colab GPU via [`notebooks/train_on_kaggle.ipynb`](notebooks/train_on_kaggle.ipynb). Until `mlruns/` & `models/checkpoints/` from that GPU run are summarized locally (`make summarize`), Transformer/ONNX numbers remain `TBD`—no metrics are ever fabricated.
+> **Selection Discipline:** All 7 Transformer runs (`configs/experiments.yaml`) were executed on a Tesla T4 GPU via [`notebooks/train_on_kaggle.ipynb`](notebooks/train_on_kaggle.ipynb) and ranked strictly by validation macro-F1 ([`docs/experiments.md`](docs/experiments.md)). The test split (`3,080` examples) was held out until final evaluation.
 
 ---
 
@@ -41,10 +41,10 @@ flowchart LR
 
 ## Key Findings (Backed by Logged Files)
 1. **Leakage-Free Dataset & `max_len=64` Justification ([`results/data_summary.json`](results/data_summary.json)):** `PolyAI/banking77` splits cleanly into `9,002` train / `1,001` validation (stratified, `seed=42`) and `3,080` untouched test queries. On train, the 99th-percentile DistilBERT length is **`51` tokens** (median `13`, max `98`), justifying `max_len=64`.
-2. **Strong Classical Baseline ([`results/baseline_metrics.json`](results/baseline_metrics.json)):** Tuning `C` strictly on validation selected `LogisticRegression(C=10.0)` (`val_macro_f1=0.8799`), achieving **`88.99%` test accuracy** and **`0.8903` macro-F1** in `6.96s` with a `6.00 MB` model.
-3. **Character Typo Fragility ([`results/robustness.json`](results/robustness.json)):** Injecting 5% character-level typos drops TF-IDF macro-F1 by **`13.88` points** (`0.8903 -> 0.7515`), highlighting why word-level n-grams struggle on noisy customer typing compared to subword Transformers.
-4. **Order Sensitivity Check ([`results/robustness.json`](results/robustness.json)):** Word shuffling drops TF-IDF macro-F1 by only `3.96` points (`0.8903 -> 0.8507`), confirming linear baselines rely mainly on keyword presence ([`results/explain/baseline_top_features.json`](results/explain/baseline_top_features.json)).
-5. **ONNX Quantization Shrinkage Verified:** Exporting our DistilBERT smoke checkpoint via Optimum + ORT dynamic INT8 reduced `.onnx` size from `255.76 MB` to `64.32 MB` (`74.9%` reduction); full test-set accuracy/latency comparisons run via `make benchmark` after GPU training.
+2. **DistilBERT Beats Strong TF-IDF Baseline & BERT-base ([`docs/experiments.md`](docs/experiments.md), [`results/transformer_metrics.json`](results/transformer_metrics.json)):** `LogisticRegression(C=10.0)` sets a high bar (`0.8903` test macro-F1), while the winning 5-epoch `distilbert-base-uncased` run (`lr=5e-5`, `bs=32`) reaches **`0.9208` test accuracy / `0.9208` macro-F1** (`+3.05` pts over baseline, `val_macro_f1=0.9192` vs `bert_base_lr3e5_ep4_bs32` at `0.8833`).
+3. **Well-Calibrated Predictions ([`results/calibration.json`](results/calibration.json), [`docs/error_analysis.md`](docs/error_analysis.md)):** DistilBERT achieves **ECE = `0.0173`** (`244` errors / `3,080`). Mean confidence is `0.9407` on correct predictions vs `0.6616` on wrong ones, and the `[0.9, 1.0]` bin covers `2,539` queries (`82.4%`) at `98.15%` accuracy.
+4. **Character Typo Fragility ([`results/robustness.json`](results/robustness.json)):** Injecting 5% character-level typos drops TF-IDF macro-F1 by **`13.88` pts** (`0.8903 -> 0.7515`) and DistilBERT by **`17.67` pts** (`0.9208 -> 0.7441`) as WordPiece fragments misspelled keywords—while DistilBERT beats TF-IDF under word shuffling (`0.8789` vs `0.8507`).
+5. **ONNX INT8 Deployment Win ([`results/benchmark.json`](results/benchmark.json)):** Dynamic INT8 quantization shrinks the model from `255.76 MB` to **`64.32 MB` (`74.9%` smaller)**, cuts batch-1 CPU p50 latency from `25.17 ms` (PyTorch) / `11.41 ms` (ONNX FP32) to **`4.96 ms` (`5.08×` faster vs PyTorch)**, and boosts batch-32 throughput to **`182.2 samples/s` (`2.81×`)** with only a **`0.060`-pt** macro-F1 drop (`0.9208 -> 0.9202`).
 
 ---
 
@@ -117,6 +117,8 @@ pytest
 ## Documentation
 * [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — Pipeline diagram, serving sequence, tool trade-offs
 * [`docs/RESULTS.md`](docs/RESULTS.md) — Full metrics tables traced to `results/` files
+* [`docs/experiments.md`](docs/experiments.md) — 7-run MLflow sweep table ranked by validation macro-F1
+* [`docs/error_analysis.md`](docs/error_analysis.md) — Confusion pairs, calibration, worst classes & SHAP evidence
 * [`docs/EXPLAINED.md`](docs/EXPLAINED.md) — File-by-file walkthrough + 40 interview Q&As grounded in this codebase
 * [`docs/RESUME_BULLETS.md`](docs/RESUME_BULLETS.md) — Resume bullets sourced from real logged outputs
 

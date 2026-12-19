@@ -1,0 +1,45 @@
+{
+  "environment": {
+    "cpu_model": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.4",
+    "threads": 4,
+    "warmup_runs": 50,
+    "timed_runs": 300,
+    "max_len": 64
+  },
+  "variants": {
+    "pytorch_fp32": {
+      "size_mb": 256.557,
+      "p50_ms": 25.17,
+      "p95_ms": 31.179,
+      "mean_ms": 26.078,
+      "batch32_throughput_sps": 64.89,
+      "accuracy": 0.9208,
+      "macro_f1": 0.9208,
+      "weighted_f1": 0.9208
+    },
+    "onnx_fp32": {
+      "size_mb": 255.765,
+      "p50_ms": 11.406,
+      "p95_ms": 12.811,
+      "mean_ms": 11.516,
+      "batch32_throughput_sps": 67.21,
+      "accuracy": 0.9208,
+      "macro_f1": 0.9208,
+      "weighted_f1": 0.9208
+    },
+    "onnx_int8": {
+      "size_mb": 64.319,
+      "p50_ms": 4.957,
+      "p95_ms": 5.998,
+      "mean_ms": 5.012,
+      "batch32_throughput_sps": 182.17,
+      "accuracy": 0.9201,
+      "macro_f1": 0.9202,
+      "weighted_f1": 0.9202
+    }
+  },
+  "quantization_macro_f1_drop_pts": 0.06,
+  "recommended_default_variant": "onnx_int8"
+}

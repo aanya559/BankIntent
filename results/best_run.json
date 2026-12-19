@@ -1,0 +1,16 @@
+{
+  "run_id": "63355c2869d343bd9a87968dc3df6059",
+  "run_name": "distilbert_lr5e5_ep5_bs32",
+  "model_name": "distilbert-base-uncased",
+  "lr": "5e-05",
+  "epochs": "5",
+  "batch_size": "32",
+  "max_len": "64",
+  "best_val_macro_f1": 0.9192,
+  "best_val_accuracy": 0.9211,
+  "training_time_sec": 132.54,
+  "gpu_name": "Tesla T4",
+  "param_count": 67012685,
+  "best_model_dir": "models/best_transformer",
+  "selection_criterion": "best_val_macro_f1"
+}

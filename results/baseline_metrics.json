@@ -11,7 +11,7 @@
       "val_accuracy": 0.8841,
       "val_macro_f1": 0.8799,
       "val_weighted_f1": 0.884,
-      "fit_time_sec": 6.245
+      "fit_time_sec": 13.738
     },
     "linear_svc": {
       "model_type": "linear_svc",
@@ -19,7 +19,7 @@
       "val_accuracy": 0.8821,
       "val_macro_f1": 0.8779,
       "val_weighted_f1": 0.8816,
-      "fit_time_sec": 0.838
+      "fit_time_sec": 1.545
     }
   },
   "test_metrics": {
@@ -27,8 +27,8 @@
     "macro_f1": 0.8903,
     "weighted_f1": 0.8903
   },
-  "training_time_sec": 6.956,
-  "inference_ms_per_sample": 0.0158,
+  "training_time_sec": 14.409,
+  "inference_ms_per_sample": 0.0331,
   "model_size_mb": 5.995,
   "vocab_size": 9584,
   "tuning_trials": [
@@ -38,7 +38,7 @@
       "val_accuracy": 0.8262,
       "val_macro_f1": 0.801,
       "val_weighted_f1": 0.8218,
-      "fit_time_sec": 3.697
+      "fit_time_sec": 8.638
     },
     {
       "model_type": "logistic_regression",
@@ -46,7 +46,7 @@
       "val_accuracy": 0.8611,
       "val_macro_f1": 0.8534,
       "val_weighted_f1": 0.8606,
-      "fit_time_sec": 3.969
+      "fit_time_sec": 8.725
     },
     {
       "model_type": "logistic_regression",
@@ -54,7 +54,7 @@
       "val_accuracy": 0.8731,
       "val_macro_f1": 0.8674,
       "val_weighted_f1": 0.8726,
-      "fit_time_sec": 4.794
+      "fit_time_sec": 11.092
     },
     {
       "model_type": "logistic_regression",
@@ -62,7 +62,7 @@
       "val_accuracy": 0.8801,
       "val_macro_f1": 0.8733,
       "val_weighted_f1": 0.8797,
-      "fit_time_sec": 5.874
+      "fit_time_sec": 13.297
     },
     {
       "model_type": "logistic_regression",
@@ -70,7 +70,7 @@
       "val_accuracy": 0.8841,
       "val_macro_f1": 0.8799,
       "val_weighted_f1": 0.884,
-      "fit_time_sec": 6.245
+      "fit_time_sec": 13.738
     },
     {
       "model_type": "linear_svc",
@@ -78,7 +78,7 @@
       "val_accuracy": 0.8781,
       "val_macro_f1": 0.8691,
       "val_weighted_f1": 0.8772,
-      "fit_time_sec": 0.596
+      "fit_time_sec": 0.775
     },
     {
       "model_type": "linear_svc",
@@ -86,7 +86,7 @@
       "val_accuracy": 0.8781,
       "val_macro_f1": 0.8727,
       "val_weighted_f1": 0.8776,
-      "fit_time_sec": 0.596
+      "fit_time_sec": 0.803
     },
     {
       "model_type": "linear_svc",
@@ -94,7 +94,7 @@
       "val_accuracy": 0.8791,
       "val_macro_f1": 0.8741,
       "val_weighted_f1": 0.8786,
-      "fit_time_sec": 0.672
+      "fit_time_sec": 0.993
     },
     {
       "model_type": "linear_svc",
@@ -102,7 +102,7 @@
       "val_accuracy": 0.8821,
       "val_macro_f1": 0.8779,
       "val_weighted_f1": 0.8816,
-      "fit_time_sec": 0.838
+      "fit_time_sec": 1.545
     },
     {
       "model_type": "linear_svc",
@@ -110,7 +110,7 @@
       "val_accuracy": 0.8811,
       "val_macro_f1": 0.8768,
       "val_weighted_f1": 0.8802,
-      "fit_time_sec": 1.062
+      "fit_time_sec": 1.724
     }
   ]
 }

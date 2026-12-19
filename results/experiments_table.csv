@@ -1,0 +1,8 @@
+run_id,run_name,model_name,lr,epochs,batch_size,max_len,best_val_macro_f1,best_val_accuracy,training_time_sec,gpu_name,param_count,checkpoint_dir
+63355c2869d343bd9a87968dc3df6059,distilbert_lr5e5_ep5_bs32,distilbert-base-uncased,5e-05,5,32,64,0.9192,0.9211,132.54,Tesla T4,67012685,models/checkpoints/distilbert_lr5e5_ep5_bs32
+606d74a410ab472b86b8cff6bda76b38,distilbert_lr5e5_ep4_bs16,distilbert-base-uncased,5e-05,4,16,64,0.9159,0.9191,146.0,Tesla T4,67012685,models/checkpoints/distilbert_lr5e5_ep4_bs16
+c4e1fdc0b64c4195b8a7330f360c69c5,distilbert_lr3e5_ep5_bs16,distilbert-base-uncased,3e-05,5,16,64,0.9079,0.9101,265.51,Tesla T4,67012685,models/checkpoints/distilbert_lr3e5_ep5_bs16
+895f7b60417f46ae8b373b359e58012b,distilbert_lr5e5_ep3_bs32,distilbert-base-uncased,5e-05,3,32,64,0.8922,0.9031,71.29,Tesla T4,67012685,models/checkpoints/distilbert_lr5e5_ep3_bs32
+348170940789409fabe7124f09bf5f6c,bert_base_lr3e5_ep4_bs32,bert-base-uncased,3e-05,4,32,64,0.8833,0.8941,177.44,Tesla T4,109541453,models/checkpoints/bert_base_lr3e5_ep4_bs32
+583ca3f0f45a4d2cac4442efaaa6cbb5,distilbert_lr2e5_ep5_bs32,distilbert-base-uncased,2e-05,5,32,64,0.8523,0.8741,112.0,Tesla T4,67012685,models/checkpoints/distilbert_lr2e5_ep5_bs32
+dfbfc56cf05847eb839afef90b19fe55,distilbert_lr2e5_ep3_bs32,distilbert-base-uncased,2e-05,3,32,64,0.7129,0.7682,78.17,Tesla T4,67012685,models/checkpoints/distilbert_lr2e5_ep3_bs32
