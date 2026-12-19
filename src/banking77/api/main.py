@@ -3,10 +3,14 @@
 from __future__ import annotations
 
 import os
+import tempfile
 import time
+import urllib.request
 import uuid
+import zipfile
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse
@@ -31,13 +35,55 @@ def _resolve_model_dir() -> str:
     return os.getenv("MODEL_DIR", default_dir)
 
 
+def _has_onnx_file(model_dir: Path) -> bool:
+    return any(
+        (model_dir / rel).is_file()
+        for rel in (
+            "model.onnx",
+            "model_quantized.onnx",
+            "fp32/model.onnx",
+            "int8/model_quantized.onnx",
+        )
+    )
+
+
+def _ensure_model_present(model_dir: str, model_url: str | None = None) -> None:
+    """Download and safely extract a zipped ONNX model bundle when MODEL_DIR is empty."""
+    target = Path(model_dir)
+    if _has_onnx_file(target):
+        return
+
+    url = (model_url if model_url is not None else os.getenv("MODEL_URL", "")).strip()
+    if not url:
+        return
+    if not (url.startswith("https://") or url.startswith("http://")):
+        raise ValueError(f"Unsupported MODEL_URL scheme: {url!r}")
+
+    target.mkdir(parents=True, exist_ok=True)
+    target_resolved = target.resolve()
+    logger.info("No ONNX model found in %s; downloading from %s...", target, url)
+
+    with tempfile.TemporaryDirectory() as tmpdir:
+        archive_path = Path(tmpdir) / "model.zip"
+        urllib.request.urlretrieve(url, archive_path)
+        with zipfile.ZipFile(archive_path, "r") as zf:
+            for member in zf.infolist():
+                dest = (target_resolved / member.filename).resolve()
+                if dest != target_resolved and target_resolved not in dest.parents:
+                    raise ValueError(f"Refusing unsafe path in MODEL_URL archive: {member.filename!r}")
+            zf.extractall(target_resolved)
+
+    logger.info("Extracted ONNX model bundle into %s", target)
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
-    """Load ONNX predictor once at startup if MODEL_DIR exists."""
+    """Load ONNX predictor once at startup, downloading from MODEL_URL if needed."""
     model_dir = _resolve_model_dir()
     app.state.model_dir = model_dir
     app.state.predictor = None
     try:
+        _ensure_model_present(model_dir)
         app.state.predictor = IntentPredictor.from_model_dir(model_dir)
     except Exception as exc:
         logger.warning("Model not loaded at startup (%s): %s", model_dir, exc)

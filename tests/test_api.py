@@ -2,11 +2,17 @@
 
 from __future__ import annotations
 
+import shutil
+import zipfile
+from pathlib import Path
+from unittest.mock import patch
+
 import numpy as np
+import pytest
 from fastapi.testclient import TestClient
 
 from banking77.api.inference import IntentPredictor
-from banking77.api.main import create_app
+from banking77.api.main import _ensure_model_present, create_app
 
 
 class _DummySession:
@@ -130,3 +136,40 @@ def test_explain_endpoint_and_missing_model_503() -> None:
     with TestClient(unloaded_app) as unloaded_client:
         unloaded_client.app.state.predictor = None
         assert unloaded_client.post("/predict", json={"text": "hello"}).status_code == 503
+
+
+def test_ensure_model_present_download_skip_and_zip_slip(tmp_path: Path) -> None:
+    model_dir = tmp_path / "models"
+    good_zip = tmp_path / "good.zip"
+    with zipfile.ZipFile(good_zip, "w") as zf:
+        zf.writestr("model_quantized.onnx", b"fake-onnx")
+        zf.writestr("config.json", b"{}")
+
+    def _fake_download(_url: str, dest: str | Path) -> tuple[str, None]:
+        shutil.copyfile(good_zip, dest)
+        return (str(dest), None)
+
+    with patch("banking77.api.main.urllib.request.urlretrieve", side_effect=_fake_download) as mock_dl:
+        _ensure_model_present(str(model_dir), model_url="https://example.com/model.zip")
+        assert mock_dl.call_count == 1
+        assert (model_dir / "model_quantized.onnx").is_file()
+        assert (model_dir / "config.json").is_file()
+
+        # Second call sees existing .onnx and skips downloading
+        _ensure_model_present(str(model_dir), model_url="https://example.com/model.zip")
+        assert mock_dl.call_count == 1
+
+    # Reject zip-slip traversal entries
+    bad_zip = tmp_path / "bad.zip"
+    with zipfile.ZipFile(bad_zip, "w") as zf:
+        zf.writestr("../escape.txt", b"boom")
+
+    def _fake_bad_download(_url: str, dest: str | Path) -> tuple[str, None]:
+        shutil.copyfile(bad_zip, dest)
+        return (str(dest), None)
+
+    with (
+        patch("banking77.api.main.urllib.request.urlretrieve", side_effect=_fake_bad_download),
+        pytest.raises(ValueError, match="unsafe path"),
+    ):
+        _ensure_model_present(str(tmp_path / "empty_models"), model_url="https://example.com/bad.zip")
