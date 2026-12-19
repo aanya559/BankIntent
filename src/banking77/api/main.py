@@ -13,6 +13,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from banking77.api.inference import IntentPredictor
@@ -98,6 +99,18 @@ def create_app(predictor: IntentPredictor | None = None) -> FastAPI:
         version="0.1.0",
         description="ONNX-accelerated customer-support intent classification service (77 classes).",
         lifespan=None if predictor is not None else lifespan,
+    )
+    allowed_origins = [
+        origin.strip()
+        for origin in os.getenv("CORS_ORIGINS", "*").split(",")
+        if origin.strip()
+    ]
+    application.add_middleware(
+        CORSMiddleware,
+        allow_origins=allowed_origins,
+        allow_credentials=False,
+        allow_methods=["*"],
+        allow_headers=["*"],
     )
     if predictor is not None:
         application.state.predictor = predictor
