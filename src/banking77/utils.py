@@ -11,7 +11,6 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-import torch
 
 
 def get_logger(name: str, level: int = logging.INFO) -> logging.Logger:
@@ -33,6 +32,7 @@ def get_logger(name: str, level: int = logging.INFO) -> logging.Logger:
 def set_seed(seed: int = 42) -> None:
     """Set deterministic random seeds across Python, NumPy, and PyTorch."""
     random.seed(seed)
+    import torch
     np.random.seed(seed)
     os.environ["PYTHONHASHSEED"] = str(seed)
     torch.manual_seed(seed)
@@ -42,6 +42,7 @@ def set_seed(seed: int = 42) -> None:
 
 def resolve_device(preference: str = "auto") -> torch.device:
     """Resolve computation device automatically ('auto', 'cuda', or 'cpu')."""
+    import torch
     if preference == "cpu":
         return torch.device("cpu")
     if preference == "cuda":
